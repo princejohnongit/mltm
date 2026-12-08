@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132A1E" />
+      <stop offset="55%" stop-color="#2B583E" />
+      <stop offset="100%" stop-color="#407554" />
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F6F8F5" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#F6F8F5" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#F6F8F5" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)" />
+  <path d="M0 540 Q260 360 520 470 T1200 410 L1200 800 L0 800 Z" fill="#1D3E2C" />
+  <path d="M0 610 Q340 470 680 560 T1200 520 L1200 800 L0 800 Z" fill="#132A1E" />
+  <ellipse cx="600" cy="500" rx="680" ry="70" fill="url(#mist)" />
+  <path d="M0 685 Q300 635 600 685 T1200 685" stroke="#46ABBC" stroke-width="10" stroke-opacity="0.55" fill="none" />
+</svg>

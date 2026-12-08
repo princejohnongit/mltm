@@ -1,0 +1,120 @@
+.facts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 560px) {
+  .facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .facts-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.fact-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 1.35rem;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+.fact-card__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  background-color: var(--color-water-50);
+  color: var(--color-water-600);
+  margin-bottom: 0.85rem;
+}
+
+.fact-card__label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-muted);
+}
+
+.fact-card__value {
+  margin-top: 0.2rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--color-forest-900);
+  line-height: 1.2;
+}
+
+.fact-card__note {
+  margin-top: 0.35rem;
+  font-size: var(--text-xs);
+  color: var(--color-ink-secondary);
+}
+
+.travel-modes {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2.25rem;
+}
+
+@media (min-width: 840px) {
+  .travel-modes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.travel-card {
+  padding: 1.35rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #ffffff 0%, var(--color-mist-50) 100%);
+  border: 1px solid var(--border-subtle);
+}
+
+.travel-card__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+
+.travel-card__icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-md);
+  background-color: var(--color-earth-100);
+  color: var(--color-earth-700);
+}
+
+.travel-card__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-forest-900);
+}
+
+.travel-card__summary {
+  margin: 0.15rem 0 0;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-water-600);
+}
+
+.travel-card__desc {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-ink-secondary);
+  line-height: 1.6;
+}
