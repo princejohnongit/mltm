@@ -24,6 +24,21 @@ npm run build
 npm run preview
 ```
 
+## Run with Docker
+
+Build and start the production Nginx container on `http://localhost:8080`:
+
+```bash
+docker build -t moolamattom-web .
+docker run -d --name moolamattom-web -p 8080:80 moolamattom-web
+```
+
+Or using Docker Compose:
+
+```bash
+docker compose up -d --build
+```
+
 ## Customizing Content & Theme
 
 The project is intentionally modular so updates take seconds:

@@ -1,0 +1,10 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: moolamattom-web:latest
+    container_name: moolamattom-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
